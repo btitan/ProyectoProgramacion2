@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Registrar Cliente</title>
+</head>
+<body>
+    <h1>Formulario de Registro</h1>
+    <form th:action="@{/registrar}" th:object="${cliente}" method="post">
+        <label>Nombre completo:</label>
+        <input type="text" th:field="*{nombre}" /><br/>
+
+        <label>Identificador único:</label>
+        <input type="text" th:field="*{identificador}" /><br/>
+
+        <label>Fecha de nacimiento:</label>
+        <input type="date" th:field="*{fechaNacimiento}" /><br/>
+
+        <label>Teléfono:</label>
+        <input type="text" th:field="*{telefono}" /><br/>
+
+        <label>Email:</label>
+        <input type="email" th:field="*{email}" /><br/>
+
+        <button type="submit">Guardar</button>
+    </form>
+</body>
+</html>
